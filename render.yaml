@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ravenstack-churn-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: oregon
+    plan: free
+    envVars:
+      - key: PORT
+        value: 8000

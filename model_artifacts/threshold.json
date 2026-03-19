@@ -1,0 +1,4 @@
+{
+  "threshold": 0.33,
+  "note": "Recall-optimised threshold selected from validation set"
+}
